@@ -7,7 +7,7 @@
   <meta name="description" content="建築費は上がり、入居者の目は厳しくなる。それでも成り立つ、これからの賃貸事業のつくり方。RCなのに坪単価80万円〜。無料相談会・資料請求受付中。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -23,7 +23,7 @@
       <span class="fade" style="--d:.6s">時代は、終わった。</span>
     </h1>
     <p class="fv__text fade" style="--d:.9s">建築費の高騰と、厳しくなる入居者の目。<br>それでも成り立つ、賃貸事業のつくり方があります。</p>
-    <a class="btn-cta fade" style="--d:1.1s" href="#contact">
+    <a class="btn-cta fade" style="--d:1.1s" href="#contact" data-purpose="相談会予約">
       <span class="btn-cta__sub">＼ 資料請求だけでもOK ／</span>
       <span class="btn-cta__main">無料相談会に予約する　<span class="arrow">→</span></span>
     </a>
@@ -185,8 +185,8 @@
     <div class="answer__top">
       <figure class="answer__img reveal-slide"><img src="assets/img/rc-mansion.jpg" alt="SIBUSAWA RCの賃貸マンション外観" width="620" height="420" loading="lazy"></figure>
       <div class="answer__txt">
-        <h2 class="h-sec fade">投資家と入居者、<br>両方のニーズを<br>満たす。</h2>
-        <img class="answer__logo fade" style="--d:.2s" src="assets/img/logo.png" alt="SIBUSAWA-STYLE" width="264" height="30">
+        <h2 class="h-sec fade">投資家と入居者、<br>両方のニーズを<br class="pc">満たす。</h2>
+        <img class="answer__logo fade" style="--d:.2s" src="assets/img/logo.png" alt="SIBUSAWA-STYLE" width="380" height="43">
       </div>
     </div>
     <div class="answer__cards">
@@ -200,6 +200,19 @@
         <p class="price__num"><span data-count="80">80</span><small>万円〜</small></p>
       </div>
     </div>
+    <div class="ans-chart fade">
+      <div class="ans-chart__head">
+        <p class="ans-chart__cap">構造別 坪単価の比較（万円／坪）</p>
+        <p class="ans-chart__diff">延床150坪なら、<br>一般的なRC造より<strong>約1.2億円の差</strong></p>
+      </div>
+      <ul class="bars">
+        <li><span class="bars__label">木造（準耐火）</span><span class="bars__bar" style="--w:118px"></span><span class="bars__val">80〜100</span></li>
+        <li><span class="bars__label">木造（耐火）</span><span class="bars__bar" style="--w:154px"></span><span class="bars__val">90〜130</span></li>
+        <li class="is-em"><span class="bars__label">SIBUSAWA RC</span><span class="bars__bar" style="--w:165px"></span><span class="bars__val">80〜140</span></li>
+        <li><span class="bars__label">S造（鉄骨）</span><span class="bars__bar" style="--w:260px"></span><span class="bars__val">170〜220</span></li>
+        <li><span class="bars__label">一般的なRC造</span><span class="bars__bar" style="--w:260px"></span><span class="bars__val">160〜220</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -211,15 +224,6 @@
     <div class="why__top">
       <div class="why__left">
         <h2 class="h-lg fade">なぜ、RCが<br>木造並みの価格で<br>建つのか。</h2>
-        <p class="why__cap">構造別 坪単価の比較（万円／坪）</p>
-        <ul class="bars">
-          <li><span class="bars__label">木造（準耐火）</span><span class="bars__bar" style="--w:118px"></span><span class="bars__val">80〜100</span></li>
-          <li><span class="bars__label">木造（耐火）</span><span class="bars__bar" style="--w:154px"></span><span class="bars__val">90〜130</span></li>
-          <li class="is-em"><span class="bars__label">SIBUSAWA RC</span><span class="bars__bar" style="--w:165px"></span><span class="bars__val">80〜140</span></li>
-          <li><span class="bars__label">S造（鉄骨）</span><span class="bars__bar" style="--w:260px"></span><span class="bars__val">170〜220</span></li>
-          <li><span class="bars__label">一般的なRC造</span><span class="bars__bar" style="--w:260px"></span><span class="bars__val">160〜220</span></li>
-        </ul>
-        <p class="why__diff"><span>延床150坪なら、一般的なRC造より</span><strong>約1.2億円の差</strong></p>
       </div>
       <ol class="reasons">
         <li class="fade">
@@ -249,7 +253,7 @@
       <p class="why__boxTitle">性能は、一般的なRCと同じ。<br>変えたのは"つくり方"。</p>
       <p class="body">従来の現場打ちRCの約2倍の強度のコンクリートを使ったうえでのコストダウンです。</p>
     </div>
-    <a class="btn-line fade" href="#contact">全プランの価格表を無料で資料請求　<span class="arrow">→</span></a>
+    <a class="btn-dark fade" href="#contact" data-purpose="資料請求">全プランの価格表を無料で資料請求　<span class="arrow">→</span></a>
   </div>
 </section>
 
@@ -302,7 +306,7 @@
       </div>
       <div class="water__txt">
         <p class="water__title fade">左：従来のRC　右：SIBUSAWA RC</p>
-        <p class="body body--light fade" style="--d:.1s">色水を垂らした吸水実験。高密度なコンクリートは、水をほとんど吸い込みません。鉄筋の錆を防ぎ、建物を長持ちさせます。</p>
+        <p class="body body--light fade" style="--d:.1s">色水を垂らしても、ほとんど吸い込まない高密度コンクリート。鉄筋を錆から守り、建物を長持ちさせます。</p>
         <p class="water__em fade" style="--d:.2s">周辺の木造アパートと差別化し、<br>家賃設定と入居率の維持へ。</p>
       </div>
     </div>
@@ -317,9 +321,9 @@
     <h2 class="h-lg fade">施工実例</h2>
     <p class="body body--ink fade">入居者に選ばれ続けている、SIBUSAWA RCの建物です。</p>
     <ul class="works__list" id="works-list">
-      <li class="fade"><figure class="works__img"><img src="assets/img/works-01.jpg" alt="駅近のRC賃貸マンション" loading="lazy"></figure><p class="works__title">駅近で満室が続く、静かなRC賃貸</p><p class="works__cat">賃貸マンション・アパート［要素材］</p></li>
-      <li class="fade" style="--d:.12s"><figure class="works__img"><img src="assets/img/works-house.jpg" alt="庭のある戸建賃貸" loading="lazy"></figure><p class="works__title">長く住み続けてもらえる、庭のある戸建賃貸</p><p class="works__cat">戸建賃貸｜規格プランA〜J（10プラン）</p></li>
-      <li class="fade" style="--d:.24s"><figure class="works__img"><img src="assets/img/works-02.jpg" alt="RCのクリニック" loading="lazy"></figure><p class="works__title">地域に根づいて通われる、RCのクリニック</p><p class="works__cat">事業用建物｜店舗・クリニックなど</p></li>
+      <li class="fade"><figure class="works__img"><img src="assets/img/works-rental.jpg" alt="RC賃貸マンション・アパートの施工例" loading="lazy"></figure><p class="works__title">賃貸マンション・アパート</p></li>
+      <li class="fade" style="--d:.12s"><figure class="works__img"><img src="assets/img/works-house-rental.jpg" alt="RC戸建賃貸の施工例" loading="lazy"></figure><p class="works__title">戸建賃貸</p></li>
+      <li class="fade" style="--d:.24s"><figure class="works__img"><img src="assets/img/works-business.jpg" alt="事業用建物の施工例" loading="lazy"></figure><p class="works__title">事業用建物</p></li>
     </ul>
     <div class="swipe" data-scroller="works-list" aria-hidden="true"><span class="swipe__dots"></span><span class="swipe__txt">スワイプ →</span></div>
   </div>
@@ -331,7 +335,7 @@
 <section class="sec sec--white plans">
   <div class="inner">
     <h2 class="h-sec fade">建築費が見えるから、<br><span class="hl">収支が描ける</span>。</h2>
-    <p class="body fade">間取りと階数を選ぶだけで建築費がわかる規格プラン。最初から数字が見えるので、計画を立てやすくなります。</p>
+    <p class="body fade">間取りと階数を選ぶだけで、建築費がわかる規格プラン。</p>
     <ul class="gallery">
       <li class="fade" style="--d:0s"><img src="assets/img/chapter03.jpg" alt="RCマンション外観（夜景）" loading="lazy"></li>
       <li class="fade" style="--d:.15s"><img src="assets/img/mansion-02.jpg" alt="RCマンション外観（夜景）" loading="lazy"></li>
@@ -349,7 +353,7 @@
     </div>
     <div class="swipe" data-scroller="plan-list" aria-hidden="true"><span class="swipe__dots"></span><span class="swipe__txt">スワイプで6タイプを見る →</span></div>
     <p class="note">※本体価格（税別）。土地代・付帯工事・外構・地盤補強等は別途。</p>
-    <a class="btn-gold fade" href="#contact">無料相談会で、あなたの土地を試算する　<span class="arrow">→</span></a>
+    <a class="btn-gold fade" href="#contact" data-purpose="相談会予約">無料相談会で、あなたの土地を試算する　<span class="arrow">→</span></a>
   </div>
 </section>
 
@@ -359,7 +363,7 @@
 <section class="sec sec--dark flow-sec">
   <div class="inner">
     <h2 class="h-sec h-sec--light fade">ご相談の流れ</h2>
-    <p class="body body--light fade">無料相談会では、あなたの土地に合うプランと建築費を無料で試算します。木造で建てた場合との比較もお出しします。会場は前橋・太田のモデルハウスです。</p>
+    <p class="body body--light fade">無料相談会では、木造で建てた場合との比較もお出しします。会場は前橋・太田のモデルハウスです。</p>
     <ol class="steps">
       <li class="step fade"><span class="step__bar"></span><p class="step__no">Step 0</p><p class="step__title">資料請求</p><p class="step__text">プラン集・価格表を<br>PDFでお送りします</p></li>
       <li class="step step--em fade" style="--d:.12s"><span class="step__bar"></span><p class="step__no">Step 1</p><p class="step__title">無料相談会</p><p class="step__text">あなたの土地に合う<br>プランと建築費を試算</p><span class="step__badge">ここで試算します</span></li>
@@ -376,15 +380,15 @@
     <div class="faq__list">
       <details class="faq__item">
         <summary><span class="faq__q">Q</span><span class="faq__ttl">工期はどのくらいですか？</span><span class="faq__icon" aria-hidden="true"></span></summary>
-        <div class="faq__a"><div class="faq__aIn"><span class="faq__aMark">A</span><p>独自の施工体制により、一般的なRC造より短く、木造に近い工期を目指せます。具体的な期間は規模やプランによって異なるため、相談会でご案内します。</p></div></div>
+        <div class="faq__a"><div class="faq__aIn"><span class="faq__aMark">A</span><p>一般的なRC造より短く、木造に近い工期が目安です。詳しくは相談会でご案内します。</p></div></div>
       </details>
       <details class="faq__item">
         <summary><span class="faq__q">Q</span><span class="faq__ttl">対応エリアはどこですか？</span><span class="faq__icon" aria-hidden="true"></span></summary>
-        <div class="faq__a"><div class="faq__aIn"><span class="faq__aMark">A</span><p>群馬県を中心に、北関東から首都圏エリアでご相談を承っています。エリア外の方も、まずはお気軽にお問い合わせください。</p></div></div>
+        <div class="faq__a"><div class="faq__aIn"><span class="faq__aMark">A</span><p>群馬県を中心に、北関東・首都圏が対応エリアです。エリア外もご相談ください。</p></div></div>
       </details>
       <details class="faq__item">
         <summary><span class="faq__q">Q</span><span class="faq__ttl">融資や相続の相談もできますか？</span><span class="faq__icon" aria-hidden="true"></span></summary>
-        <div class="faq__a"><div class="faq__aIn"><span class="faq__aMark">A</span><p>はい、融資条件や建物評価、将来の売却・承継まで含めて計画をご提案します。法定耐用年数47年のRC造は、長期保有や次の世代への承継にも向いています。</p></div></div>
+        <div class="faq__a"><div class="faq__aIn"><span class="faq__aMark">A</span><p>はい。融資から将来の売却・相続まで、一緒に計画します。RC造は耐用年数47年で長期保有にも有利です。</p></div></div>
       </details>
     </div>
   </div>
@@ -394,11 +398,11 @@
 <section class="sec sec--white contact" id="contact">
   <div class="inner">
     <h2 class="contact__title fade">無料相談・資料請求</h2>
-    <p class="contact__lead fade">無料相談会のご予約も、資料請求も、こちらのフォームからまとめて受け付けています。どちらも無料です。</p>
+    <p class="contact__lead fade">相談会のご予約も資料請求も、こちらのフォームから受け付けています。</p>
     <ul class="contact__checks fade">
-      <li>✓ 相談・プラン提案・収支試算・資料はすべて無料</li>
-      <li>✓ 活用方法が決まっていなくてもOK</li>
-      <li>✓ 無理な営業はいたしません</li>
+      <li>✓ 相談・試算・資料はすべて無料</li>
+      <li>✓ 活用方法が未定でもOK</li>
+      <li>✓ 無理な営業はしません</li>
     </ul>
 
     <!-- 送信先は未設定です。実運用時は action を本番のフォーム送信先に差し替えてください。 -->
@@ -489,6 +493,12 @@
 </section>
 
 </main>
+
+<!-- 追従CTA：FVを過ぎたら表示し、フォームが見えている間は隠す -->
+<nav class="float-cta" aria-label="お問い合わせ">
+  <a class="float-cta__btn float-cta__btn--sub" href="#contact" data-purpose="資料請求"><span class="float-cta__small">無料</span>資料請求</a>
+  <a class="float-cta__btn float-cta__btn--main" href="#contact" data-purpose="相談会予約"><span class="float-cta__small">＼ 資料請求だけでもOK ／</span><span>無料相談会を予約する <span class="arrow">→</span></span></a>
+</nav>
 
 <footer class="footer">
   <img src="assets/img/logo.png" alt="SIBUSAWA-STYLE" width="180" height="20">

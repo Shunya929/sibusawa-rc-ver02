@@ -100,6 +100,17 @@
     update();
   });
 
+  /* ---------- 追従CTA：FVを過ぎたら表示、フォーム表示中は隠す ---------- */
+  const floatCta = document.querySelector('.float-cta');
+  const fvEl = document.querySelector('.fv');
+  const contactEl = document.getElementById('contact');
+  if (floatCta && fvEl && contactEl && 'IntersectionObserver' in window) {
+    const seen = { fv: true, contact: false };
+    const sync = () => floatCta.classList.toggle('is-show', !seen.fv && !seen.contact);
+    new IntersectionObserver(([e]) => { seen.fv = e.isIntersecting; sync(); }).observe(fvEl);
+    new IntersectionObserver(([e]) => { seen.contact = e.isIntersecting; sync(); }, { rootMargin: '0px 0px -30% 0px' }).observe(contactEl);
+  }
+
   /* ---------- FAQ accordion (height animation 0.3s) ---------- */
   document.querySelectorAll('.faq__item').forEach((item) => {
     const summary = item.querySelector('summary');
@@ -136,6 +147,20 @@
   };
   reserveBox.addEventListener('change', syncReserve);
   syncReserve();
+
+  // CTAボタンの種類に合わせて「ご希望の内容」を選んでおく
+  document.querySelectorAll('a[data-purpose]').forEach((a) => {
+    a.addEventListener('click', () => {
+      const docBox = form.querySelector('input[value="資料請求"]');
+      if (a.dataset.purpose === '資料請求') {
+        docBox.checked = true;
+        reserveBox.checked = false;
+      } else {
+        reserveBox.checked = true;
+      }
+      syncReserve();
+    });
+  });
 
   // 郵便番号 → 住所自動入力（zipcloud API）
   const zip = form.querySelector('#f-zip');
