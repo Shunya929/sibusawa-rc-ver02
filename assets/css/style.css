@@ -277,9 +277,9 @@ a:hover .arrow, button:hover .arrow { transform: translateX(6px); }
 .cause__plus { font-family: var(--serif-en); font-weight: 500; font-size: 24px; color: var(--gold-dk); text-align: center; }
 .cause__result { font-family: var(--mincho); font-weight: 600; font-size: 28px; color: var(--gold-dk); text-align: right; }
 
-.note-src { font-size: 16px; color: var(--ink-2); margin-bottom: 64px; word-break: break-all; }
-.note-src a { color: inherit; text-decoration: none; }
-.note-src a:hover { text-decoration: underline; }
+.note-src { font-size: 16px; color: var(--ink-2); margin-bottom: 64px; }
+.note-src a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.note-src a:hover { color: var(--gold-dk); }
 
 .compare { margin-bottom: 64px; }
 .compare__cap { font-weight: 700; font-size: 23px; margin-bottom: 16px; }
@@ -371,23 +371,25 @@ a:hover .arrow, button:hover .arrow { transform: translateX(6px); }
 /* =========================================================
    06 答え
    ========================================================= */
-.answer .inner { display: flex; flex-direction: column; gap: 80px; }
+.answer { padding-bottom: 110px; }
+.answer .inner { display: flex; flex-direction: column; gap: 56px; }
 .answer__top { display: flex; align-items: center; gap: 72px; }
 .answer__img { width: 620px; flex-shrink: 0; overflow: hidden; }
 .answer__img img { width: 620px; height: 420px; object-fit: cover; }
 .answer__txt { flex: 1; display: flex; flex-direction: column; gap: 24px; }
 .answer__logo { width: 264px; height: 30px; object-fit: contain; }
-.answer__cards { display: flex; gap: 24px; align-items: flex-start; }
+.answer__cards { display: flex; gap: 24px; align-items: stretch; }
 .answer__card { flex: 1; background: var(--beige); padding: 36px 40px; display: flex; flex-direction: column; gap: 10px; }
 .answer__for { font-size: 21px; font-weight: 500; letter-spacing: .1em; color: var(--gold-dk); }
 .answer__val { font-family: var(--mincho); font-weight: 600; font-size: 38px; }
 .answer__sub { font-size: 22px; }
-.price { padding-top: 24px; display: flex; flex-direction: column; gap: 4px; }
+.price { padding-top: 28px; display: flex; flex-direction: column; }
 .price__line { display: block; height: 1px; width: 100%; background: var(--gold-dk); }
-.price__label { font-size: 24px; }
-.price__num { display: flex; align-items: baseline; gap: 6px; font-family: var(--mincho); }
-.price__num span { font-weight: 500; font-size: 143px; line-height: 1.3; color: var(--gold-dk); }
-.price__num small { font-weight: 600; font-size: 27px; color: var(--ink); }
+.price__row { display: flex; align-items: baseline; justify-content: center; gap: 16px; }
+.price__label { font-size: 26px; }
+.price__num { display: flex; align-items: baseline; gap: 16px; font-family: var(--mincho); white-space: nowrap; }
+.price__num span { font-weight: 500; font-size: 120px; line-height: 1.1; color: var(--gold-dk); }
+.price__num small { font-weight: 600; font-size: 28px; color: var(--ink); }
 
 /* =========================================================
    07 なぜこの価格か
@@ -509,7 +511,11 @@ a:hover .arrow, button:hover .arrow { transform: translateX(6px); }
 .works__list li:hover .works__img::after { opacity: 0; }
 .works__title { font-family: var(--mincho); font-weight: 600; font-size: 27px; }
 .works__cat { font-size: 19px; }
-.works__voice { border: 1px solid var(--line); padding: 32px 40px; font-family: var(--mincho); font-weight: 600; font-size: 23px; }
+.swipe { display: none; align-items: center; justify-content: space-between; }
+.swipe__dots { display: flex; gap: 6px; }
+.swipe__dots i { width: 6px; height: 6px; border-radius: 3px; background: #cfc6b6; transition: width .3s var(--ease), background .3s; }
+.swipe__dots i.is-active { width: 18px; background: var(--gold-dk); }
+.swipe__txt { font-size: 13px; color: #6e6a63; }
 
 /* =========================================================
    11 料金
@@ -806,15 +812,19 @@ legend.field__label { margin-bottom: 10px; }
   .dilemma__end { font-size: 20px; text-align: left; }
 
   .answer .inner { gap: 40px; }
-  .answer__logo { width: 200px; height: 23px; }
-  .answer__cards { flex-direction: column; gap: 12px; align-items: stretch; }
-  .answer__card { padding: 20px 24px; gap: 6px; }
-  .answer__for { font-size: 14px; }
-  .answer__val { font-size: 24px; }
-  .answer__sub { font-size: 15px; }
-  .price__label { font-size: 16px; }
-  .price__num span { font-size: 88px; }
-  .price__num small { font-size: 20px; }
+  .answer__logo { width: 170px; height: 15px; }
+  .answer { padding-bottom: 64px; }
+  .answer__cards { gap: 24px; align-items: flex-start; }
+  .answer__card { padding: 25px 20px; gap: 10px; }
+  .answer__for { font-size: 15px; line-height: 1.75; }
+  .answer__val { font-size: 17px; line-height: 1.6; }
+  .answer__sub { font-size: 13px; }
+  .price { padding-top: 17px; }
+  .price__row { flex-direction: column; align-items: center; gap: 4px; }
+  .price__label { font-size: 15px; line-height: 1.75; }
+  .price__num { gap: 6px; }
+  .price__num span { font-size: 60px; line-height: normal; }
+  .price__num small { font-size: 20px; line-height: 1.5; }
 
   .why .inner { gap: 40px; }
   .why__left { position: static; gap: 20px; }
@@ -861,31 +871,37 @@ legend.field__label { margin-bottom: 10px; }
   .water__em { font-size: 19px; line-height: 1.6; }
 
   .works .inner { gap: 24px; }
-  .works__list { grid-template-columns: 1fr; gap: 32px; }
-  .works__img { height: auto; aspect-ratio: 4 / 3; }
-  .works__title { font-size: 19px; }
+  .works__list {
+    display: flex; gap: 12px; margin: 0 -20px; padding: 0 20px;
+    overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 20px; scrollbar-width: none;
+  }
+  .works__list::-webkit-scrollbar { display: none; }
+  .works__list li { flex: 0 0 280px; gap: 10px; scroll-snap-align: start; }
+  .works__img { height: 320px; }
+  .works__title { font-size: 17px; line-height: 1.6; }
   .works__cat { font-size: 14px; }
-  .works__voice { padding: 20px; font-size: 16px; }
+  .swipe { display: flex; }
 
-  .plans .inner { gap: 32px; }
-  .plans .h-sec { margin-bottom: -12px; }
-  .gallery { grid-template-columns: repeat(3, 1fr); gap: 6px; }
-  .gallery li { height: 80px; }
+  .plans .inner { gap: 20px; }
+  .plans .h-sec { margin-bottom: 2px; }
+  .gallery { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .gallery li { height: 114px; }
+  .gallery li:first-child { grid-column: 1 / -1; height: 232px; }
   .plan-wrap { margin: 0 -20px; width: calc(100% + 40px); }
   .plan-list {
     display: flex; gap: 12px;
     overflow-x: auto; scroll-snap-type: x mandatory;
-    padding: 0 20px 8px; scrollbar-width: none;
+    padding: 0 20px; scroll-padding: 0 20px; scrollbar-width: none;
   }
   .plan-list::-webkit-scrollbar { display: none; }
-  .plan { flex: 0 0 78%; scroll-snap-align: center; padding: 14px 16px; }
-  .plan img { height: auto; aspect-ratio: 800 / 536; }
-  .plan__name { font-size: 20px; }
-  .plan__name small { font-size: 14px; }
-  .plan__row span { font-size: 14px; }
-  .plan__row b { font-size: 20px; }
-  .plan-hint { text-align: center; font-size: 12px; color: var(--ink-2); margin-top: 10px; letter-spacing: .08em; }
-  .note { font-size: 13px; }
+  .plan { flex: 0 0 280px; scroll-snap-align: start; padding: 14px; }
+  .plan img { height: 245px; }
+  .plan__name { font-size: 20px; line-height: 1.5; }
+  .plan__name small { font-size: 15px; }
+  .plan__row span { font-size: 15px; line-height: 1.75; }
+  .plan__row b { font-size: 20px; line-height: 1.5; }
+  .plans .swipe { width: 100%; }
+  .note { font-size: 15px; }
 
   .flow-sec .inner { gap: 28px; }
   .flow-sec .body { font-size: 15px; line-height: 1.8; }

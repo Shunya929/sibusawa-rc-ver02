@@ -71,7 +71,7 @@
         <img src="assets/img/cost-graph.png" alt="建設工事費デフレーター推移グラフ（2020年度＝100）。2020→2025年度の5年で+22.5%、2025年度は122.5" width="560" height="420">
       </figure>
     </div>
-    <p class="note-src">出典：国土交通省「建設工事費デフレーター（2020年度基準）」年度別・住宅（鉄筋RC）を基に作成。2024・2025年度は暫定値。<br><a href="https://www.mlit.go.jp/statistics/details/t-other-2_tk_000362.html" target="_blank" rel="noopener">https://www.mlit.go.jp/statistics/details/t-other-2_tk_000362.html</a></p>
+    <p class="note-src">出典：国土交通省「<a href="https://www.mlit.go.jp/statistics/details/t-other-2_tk_000362.html" target="_blank" rel="noopener">建設工事費デフレーター</a>」住宅（鉄筋RC）。2024・2025年度は暫定値。</p>
 
     <div class="compare">
       <p class="compare__cap fade">同じ建物を、これまでといま建てたら</p>
@@ -195,8 +195,10 @@
     </div>
     <div class="price">
       <span class="price__line draw-line"></span>
-      <p class="price__label">RCなのに、坪単価</p>
-      <p class="price__num"><span data-count="80">80</span><small>万円〜</small></p>
+      <div class="price__row">
+        <p class="price__label">RCなのに、坪単価</p>
+        <p class="price__num"><span data-count="80">80</span><small>万円〜</small></p>
+      </div>
     </div>
   </div>
 </section>
@@ -314,12 +316,12 @@
   <div class="inner">
     <h2 class="h-lg fade">施工実例</h2>
     <p class="body body--ink fade">入居者に選ばれ続けている、SIBUSAWA RCの建物です。</p>
-    <ul class="works__list">
+    <ul class="works__list" id="works-list">
       <li class="fade"><figure class="works__img"><img src="assets/img/works-01.jpg" alt="駅近のRC賃貸マンション" loading="lazy"></figure><p class="works__title">駅近で満室が続く、静かなRC賃貸</p><p class="works__cat">賃貸マンション・アパート［要素材］</p></li>
       <li class="fade" style="--d:.12s"><figure class="works__img"><img src="assets/img/works-house.jpg" alt="庭のある戸建賃貸" loading="lazy"></figure><p class="works__title">長く住み続けてもらえる、庭のある戸建賃貸</p><p class="works__cat">戸建賃貸｜規格プランA〜J（10プラン）</p></li>
       <li class="fade" style="--d:.24s"><figure class="works__img"><img src="assets/img/works-02.jpg" alt="RCのクリニック" loading="lazy"></figure><p class="works__title">地域に根づいて通われる、RCのクリニック</p><p class="works__cat">事業用建物｜店舗・クリニックなど</p></li>
     </ul>
-    <div class="works__voice fade">「木造で計画していたが、同じ予算でRCが建てられた」など、オーナー様の声を掲載［要素材］</div>
+    <div class="swipe" data-scroller="works-list" aria-hidden="true"><span class="swipe__dots"></span><span class="swipe__txt">スワイプ →</span></div>
   </div>
 </section>
 
@@ -336,7 +338,7 @@
       <li class="fade" style="--d:.3s"><img src="assets/img/mansion-03.jpg" alt="RCマンション外観" loading="lazy"></li>
     </ul>
     <div class="plan-wrap">
-      <ul class="plan-list">
+      <ul class="plan-list" id="plan-list">
         <li class="plan"><img src="assets/img/plan-01.jpg" alt="プラン① 1K 外観パース" loading="lazy"><p class="plan__name">① 1K<small>27.45㎡</small></p><p class="plan__row"><span>2階建 8戸</span><b>5,826万円</b></p><p class="plan__row"><span>3階建 12戸</span><b>9,962万円</b></p></li>
         <li class="plan"><img src="assets/img/plan-02.jpg" alt="プラン② 1LDK 外観パース" loading="lazy"><p class="plan__name">② 1LDK<small>35.68㎡</small></p><p class="plan__row"><span>2階建 8戸</span><b>7,137万円</b></p><p class="plan__row"><span>3階建 12戸</span><b>12,867万円</b></p></li>
         <li class="plan"><img src="assets/img/plan-03.jpg" alt="プラン③ 1LDK 外観パース" loading="lazy"><p class="plan__name">③ 1LDK<small>40.66㎡</small></p><p class="plan__row"><span>2階建 8戸</span><b>8,492万円</b></p><p class="plan__row"><span>3階建 12戸</span><b>14,938万円</b></p></li>
@@ -344,8 +346,8 @@
         <li class="plan"><img src="assets/img/plan-05.jpg" alt="プラン⑤ 1LDK 外観パース" loading="lazy"><p class="plan__name">⑤ 1LDK<small>47.24㎡</small></p><p class="plan__row"><span>2階建 8戸</span><b>8,241万円</b></p><p class="plan__row"><span>3階建 12戸</span><b>14,404万円</b></p></li>
         <li class="plan"><img src="assets/img/plan-06.jpg" alt="プラン⑥ 2LDK 外観パース" loading="lazy"><p class="plan__name">⑥ 2LDK<small>55.14㎡</small></p><p class="plan__row"><span>2階建 8戸</span><b>10,675万円</b></p><p class="plan__row"><span>3階建 12戸</span><b>18,882万円</b></p></li>
       </ul>
-      <p class="plan-hint sp">← スワイプで全プランを見る →</p>
     </div>
+    <div class="swipe" data-scroller="plan-list" aria-hidden="true"><span class="swipe__dots"></span><span class="swipe__txt">スワイプで6タイプを見る →</span></div>
     <p class="note">※本体価格（税別）。土地代・付帯工事・外構・地盤補強等は別途。</p>
     <a class="btn-gold fade" href="#contact">無料相談会で、あなたの土地を試算する　<span class="arrow">→</span></a>
   </div>

@@ -83,6 +83,23 @@
     onScroll();
   }
 
+  /* ---------- SP carousel dots ---------- */
+  document.querySelectorAll('.swipe[data-scroller]').forEach((swipe) => {
+    const scroller = document.getElementById(swipe.dataset.scroller);
+    const dotsWrap = swipe.querySelector('.swipe__dots');
+    if (!scroller || !dotsWrap) return;
+    const items = Array.from(scroller.children);
+    const dots = items.map(() => dotsWrap.appendChild(document.createElement('i')));
+    const update = () => {
+      const max = scroller.scrollWidth - scroller.clientWidth;
+      const idx = max > 0 ? Math.round((scroller.scrollLeft / max) * (items.length - 1)) : 0;
+      dots.forEach((d, i) => d.classList.toggle('is-active', i === idx));
+    };
+    scroller.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
+
   /* ---------- FAQ accordion (height animation 0.3s) ---------- */
   document.querySelectorAll('.faq__item').forEach((item) => {
     const summary = item.querySelector('summary');
