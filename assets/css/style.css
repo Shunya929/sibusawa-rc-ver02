@@ -41,8 +41,10 @@ body {
   background: #fff;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
+/* 横はみ出しを画面側で切る（iOS Safari は body 側の指定だけでは効かないことがある） */
+html { overflow-x: hidden; }
 h1, h2, h3, p, ul, ol, figure, table { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 img { display: block; max-width: 100%; height: auto; }
@@ -459,7 +461,7 @@ a:hover .arrow, button:hover .arrow { transform: translateX(6px); }
 /* =========================================================
    09 住性能
    ========================================================= */
-.perf { background: var(--dark-2); padding-bottom: 140px; color: var(--cream); }
+.perf { background: var(--dark-2); padding-bottom: 140px; color: var(--cream); overflow-x: clip; }
 .perf__hero {
   position: relative; height: 620px; overflow: hidden;
   display: flex; align-items: flex-end;
@@ -735,16 +737,23 @@ legend.field__label { margin-bottom: 10px; }
   .btn-line, .btn-gold { font-size: 15px; padding: 16px 12px; letter-spacing: .02em; width: 100%; justify-content: center; white-space: nowrap; }
 
   /* FV：写真を上に全体表示、コピーは下 */
-  .fv { display: block; height: auto; min-height: 0; max-height: none; background: var(--dark); }
-  .fv::before { height: 90px; }
-  .fv__bg { position: relative; height: 263px; }
-  .fv__bg::after { display: none; }
-  .fv__logo { top: 16px; left: 16px; }
+  /* SP：写真を全画面に敷き、下部の暗いグラデーションにコピーを重ねる */
+  .fv { height: 100vh; height: 100svh; min-height: 600px; max-height: 860px; background: var(--black); }
+  .fv::before { height: 110px; }
+  .fv__bg img { object-position: 38% center; }
+  .fv__bg::after {
+    background: linear-gradient(180deg,
+      rgba(11,12,14,.05) 0%, rgba(11,12,14,.15) 30%,
+      rgba(11,12,14,.72) 55%, rgba(11,12,14,.92) 78%, rgba(11,12,14,.96) 100%);
+  }
+  .fv__logo { top: 20px; left: 20px; }
   .fv__logo img { width: 150px; height: 17px; }
-  .fv__body { padding: 32px 20px 44px; gap: 16px; }
-  .fv__lead { font-size: 13px; letter-spacing: .12em; }
-  .fv__title { font-size: 29px; line-height: 1.5; }
-  .fv__text { font-size: 15px; line-height: 1.8; }
+  .fv__body { width: 100%; padding: 0 20px 48px; gap: 16px; }
+  .fv__lead { display: flex; align-items: center; gap: 12px; font-size: 13px; letter-spacing: .12em; }
+  .fv__lead::before { content: ""; width: 28px; height: 1px; background: var(--gold); }
+  .fv__title { font-size: 30px; line-height: 1.5; }
+  .fv__text { font-size: 14px; line-height: 1.9; letter-spacing: .02em; }
+  .fv .btn-cta { margin-top: 8px; }
   .btn-cta { padding: 11px 24px 13px; }
   .btn-cta__sub { font-size: 15px; }
   .btn-cta__main { font-size: 18px; }
