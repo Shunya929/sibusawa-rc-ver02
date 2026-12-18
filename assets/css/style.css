@@ -524,8 +524,11 @@ a:hover .arrow, button:hover .arrow { transform: translateX(6px); }
 
 .water { display: flex; align-items: center; gap: 56px; }
 .water__imgs { display: flex; gap: 16px; flex-shrink: 0; }
-.water__img { width: 230px; height: 420px; background: #d9d4d2; }
-.water__img img { width: 100%; height: 100%; object-fit: contain; }
+.water__img { width: 230px; display: flex; flex-direction: column; }
+.water__img img { width: 100%; height: auto; aspect-ratio: 230 / 418; object-fit: cover; display: block; background: #d9d4d2; }
+.water__cap { padding: 10px 4px; text-align: center; font-family: var(--mincho); font-weight: 600; font-size: 16px; letter-spacing: .06em; color: #d6d1c4; background: rgba(255,255,255,.08); }
+.water__img--ours img { outline: 2px solid var(--gold); outline-offset: -2px; }
+.water__img--ours .water__cap { color: var(--black); background: var(--gold); }
 .water__txt { flex: 1; display: flex; flex-direction: column; gap: 20px; }
 .water__title { font-family: var(--mincho); font-weight: 600; font-size: 30px; color: var(--cream); }
 .water__em { font-family: var(--mincho); font-weight: 600; font-size: 32px; line-height: 1.65; color: var(--gold-lt); }
@@ -914,7 +917,8 @@ legend.field__label { margin-bottom: 10px; }
   .spec__sub { font-size: 15px; }
   .water { gap: 28px; }
   .water__imgs { width: 100%; gap: 10px; }
-  .water__img { flex: 1; width: auto; height: auto; aspect-ratio: 230 / 420; }
+  .water__img { flex: 1; width: auto; }
+  .water__cap { font-size: 13px; padding: 8px 2px; }
   .water__title { font-size: 18px; }
   .water__em { font-size: 19px; line-height: 1.6; }
 
